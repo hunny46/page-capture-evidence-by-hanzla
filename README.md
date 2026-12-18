@@ -1,6 +1,6 @@
 # Page Capture Evidence by Hanzla
 
-Capture a reproducible snapshot of an authorized public or user-provided web page.
+Capture public web page evidence with source URLs and timestamps, and extract structured facts.
 
 Created by **Hanzla Madni**, Creative Director. [@hunny46](https://github.com/hunny46)
 
@@ -11,3 +11,7 @@ Clone this repository or download its ZIP. Copy the folder into your Codex skill
 ## Companion workflow
 
 [Web Research Evidence](web-research-evidence.md)
+
+## Example
+
+Capture pricing on desktop and mobile. Record each URL, viewport, billing toggle and timestamp.
